@@ -1,3 +1,5 @@
+using ConsoleInput;
+
 namespace Windchill;
 
 internal static class Program

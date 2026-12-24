@@ -1,6 +1,6 @@
 using System.Globalization;
 
-namespace Windchill;
+namespace ConsoleInput;
 
 public enum DecimalSeparator
 {
