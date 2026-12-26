@@ -10,6 +10,6 @@ public enum DecimalSeparator
 
 public static class CultureInfos
 {
-	public static readonly CultureInfo German = CultureInfo.GetCultureInfo("de-DE");
-	public static readonly CultureInfo British = CultureInfo.GetCultureInfo("en-GB");
+	public static CultureInfo German => CultureInfo.GetCultureInfo("de-DE");
+	public static CultureInfo British => CultureInfo.GetCultureInfo("en-GB");
 }
