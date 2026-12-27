@@ -19,7 +19,7 @@ Decimal numbers are entered with a comma, e.g. `5,5`.
 | --- | :---: |
 | [Body-Mass-Index](Body-Mass-Index/task.md) | ✅ |
 | [Braking-Distance](Braking-Distance/task.md) | ✅ |
-| [Car-Rental](Car-Rental/task.md) | |
+| [Car-Rental](Car-Rental/task.md) | ✅ |
 | [GPS-Coords-Calc](GPS-Coords-Calc/task.md) | ✅ |
 | [Loyalty-Bonus](Loyalty-Bonus/task.md) | |
 | [Minimum-Salary](Minimum-Salary/task.md) | ✅ |
