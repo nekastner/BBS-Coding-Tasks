@@ -23,7 +23,7 @@ Decimal numbers are entered with a comma, e.g. `5,5`.
 | [GPS-Coords-Calc](GPS-Coords-Calc/task.md) | ✅ |
 | [Loyalty-Bonus](Loyalty-Bonus/task.md) | ✅ |
 | [Minimum-Salary](Minimum-Salary/task.md) | ✅ |
-| [Premium-Wage](Premium-Wage/task.md) | |
+| [Premium-Wage](Premium-Wage/task.md) | ✅ |
 | [Price-List](Price-List/task.md) | ✅ |
 | [Shipping-Costs](Shipping-Costs/task.md) | ✅ |
 | [Trigonometric-Functions](Trigonometric-Functions/task.md) | ✅ |
