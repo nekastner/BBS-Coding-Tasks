@@ -22,15 +22,28 @@ public abstract class NumberInput<TSelf, TNumber>
 		? CultureInfos.German
 		: CultureInfos.British;
 
-	private static string UnitSuffix => TSelf.Unit != null ? $" in {TSelf.Unit}" : "";
-	private static string MaxPrefix => TSelf.IsMaxExclusive ? "below " : "";
-	private static string Prompt => string.Create(Culture, $"{TSelf.Sign}{UnitSuffix} [{TSelf.Min} to {MaxPrefix}{TSelf.Max}]: ");
+	private static string RangeText
+	{
+		get
+		{
+			string maxPrefix = TSelf.IsMaxExclusive ? "below " : "";
+			return string.Create(Culture, $"{TSelf.Min} to {maxPrefix}{TSelf.Max}");
+		}
+	}
+	private static string PromptText
+	{
+		get
+		{
+			string unitSuffix = TSelf.Unit != null ? $" in {TSelf.Unit}" : "";
+			return $"{TSelf.Sign}{unitSuffix} [{RangeText}]: ";
+		}
+	}
 
 	public static TNumber ReadFromUser()
 	{
 		while (true)
 		{
-			Console.Write(Prompt);
+			Console.Write(PromptText);
 			string input = Console.ReadLine() ?? throw new EndOfStreamException();
 
 			bool isInputParsable = TNumber.TryParse(input, NumberStyles.Float, Culture, out TNumber number);
@@ -40,7 +53,7 @@ public abstract class NumberInput<TSelf, TNumber>
 				return number;
 			}
 
-			Console.WriteLine(string.Create(Culture, $"Invalid input. Please enter a number within the range {TSelf.Min} to {TSelf.Max}, using the format {5.5}."));
+			Console.WriteLine(string.Create(Culture, $"Invalid input. Please enter a number within the range {RangeText}, using the format {5.5}."));
 		}
 	}
 
