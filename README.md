@@ -27,7 +27,7 @@ Decimal numbers are entered with a comma, e.g. `5,5`.
 | [Price-List](Price-List/task.md) | ✅ |
 | [Shipping-Costs](Shipping-Costs/task.md) | ✅ |
 | [Trigonometric-Functions](Trigonometric-Functions/task.md) | ✅ |
-| [Weekday-Calc](Weekday-Calc/task.md) | |
+| [Weekday-Calc](Weekday-Calc/task.md) | ✅ |
 | [Windchill](Windchill/task.md) | ✅ |
 
 `ConsoleInput` is a shared library for validated number input and culture-specific formatting.
