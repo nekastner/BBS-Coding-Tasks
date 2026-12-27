@@ -18,7 +18,7 @@ Decimal numbers are entered with a comma, e.g. `5,5`.
 | Task | Solved |
 | --- | :---: |
 | [Body-Mass-Index](Body-Mass-Index/task.md) | ✅ |
-| [Braking-Distance](Braking-Distance/task.md) | |
+| [Braking-Distance](Braking-Distance/task.md) | ✅ |
 | [Car-Rental](Car-Rental/task.md) | |
 | [GPS-Coords-Calc](GPS-Coords-Calc/task.md) | ✅ |
 | [Loyalty-Bonus](Loyalty-Bonus/task.md) | |
